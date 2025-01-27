@@ -1,1 +1,5 @@
-Welcome to the AcmeTickets2025 wiki!
+Welcome to the AcmeTicket2025 wiki!
+
+Give me 12312 cows. 
+
+![Plumex](./out/plumex.png)
